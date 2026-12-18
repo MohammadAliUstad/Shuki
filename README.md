@@ -28,22 +28,6 @@ Shuki keeps your notes and your tasks in one simple app. Jot down a thought, add
 
 ---
 
-## 📱 Screenshots
-
-<p align="center">
-  <img src="Screenshots/IMG_0330.JPG" alt="Shuki screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0331.JPG" alt="Shuki screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0332.JPG" alt="Shuki screenshot" width="32.6%"/>
-</p>
-
-<p align="center">
-  <img src="Screenshots/IMG_0333.JPG" alt="Shuki screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0334.JPG" alt="Shuki screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0335.JPG" alt="Shuki screenshot" width="32.6%"/>
-</p>
-
----
-
 ## Technical Architecture
 
 Shuki follows MVVM with a repository layer over a Room database.
